@@ -1,0 +1,39 @@
+.button{
+    border:none;
+    height:40px;
+    padding:6px 18px;
+    background:var(--pink-dark);
+    color:white;
+    font-size:0.95rem;
+    border-radius:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.button:hover{
+    opacity:.85;
+}
+
+.button.blue{
+    background:#f5b1cc;
+}
+
+.button.green{
+    background:#f3a7c4;
+}
+
+.button.red{
+    background:#f28ab2;
+}
+
+@media(max-width:480px){
+    .button.mobile{
+        border-radius:50%;
+        width:50px;
+        height:50px;
+        position:fixed;
+        bottom:20px;
+        right:20px;
+        font-size:1.5rem;
+    }
+}

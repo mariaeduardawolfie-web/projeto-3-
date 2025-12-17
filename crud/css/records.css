@@ -1,0 +1,27 @@
+.records{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.records th{
+    background:var(--pink-main);
+    color:white;
+    height:50px;
+    padding-left:20px;
+}
+
+.records td{
+    height:50px;
+    padding-left:20px;
+    border-bottom:1px solid #eee;
+}
+
+.records tr:hover{
+    background:var(--pink-light);
+}
+
+.records th:last-child,
+.records td:last-child{
+    text-align:center;
+    min-width:140px;
+}
